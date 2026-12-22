@@ -1,0 +1,8 @@
+# 量化选股平台 - Python 后端依赖
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+httpx==0.27.0
+websockets==12.0
+cachetools==5.3.3
+pydantic==2.8.2
+python-multipart==0.0.9
